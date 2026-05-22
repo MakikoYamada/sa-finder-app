@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# Overpass Turbo からの中間 GeoJSON (再生成可、サイズ大)
+export.geojson
+
+# Cloudflare Wrangler
+.wrangler
+
